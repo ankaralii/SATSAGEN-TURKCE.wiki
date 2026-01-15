@@ -1,6 +1,5 @@
 ## İçindekiler
 
-* [Giriş: SATSAGEN ve Donanım](Home)
 * [Bölüm 1: Kurulum ve Hazırlık](Bolum-1-Kurulum)
     * [Sürücü ve Firmware Kurulumu](Bolum-1-Kurulum#12-sürücü-driver-kurulumu)
     * [Frekans Genişletme (Hack)](Bolum-1-Kurulum#14-satsagen-kurulumu-ve-frekans-genişletme)
